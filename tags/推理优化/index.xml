@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>推理优化 on J.Min&#39;Log</title>
+    <link>https://jmin-ai.github.io/tags/%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96/</link>
+    <description>Recent content in 推理优化 on J.Min&#39;Log</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Fri, 05 Sep 2025 15:00:00 +0800</lastBuildDate>
+    <atom:link href="https://jmin-ai.github.io/tags/%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>大语言模型推理</title>
+      <link>https://jmin-ai.github.io/posts/llm-inference/</link>
+      <pubDate>Fri, 05 Sep 2025 15:00:00 +0800</pubDate>
+      <guid>https://jmin-ai.github.io/posts/llm-inference/</guid>
+      <description>&lt;p&gt;近年来，大语言模型（Large Language Models, LLM）在自然语言处理、代码生成等领域取得了突破性进展。然而，这些模型通常需要大量的计算资源进行推理，这给实际应用带来了挑战。&lt;/p&gt;
+&lt;p&gt;Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without generally learning or completing the intended task. Reward hacking has been observed in various reinforcement learning settings, including those involving large language models (LLMs).&lt;/p&gt;
+&lt;p&gt;Date May 12, 2025 | [Estimated Reading Time: 10 min] | Author: XXX&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

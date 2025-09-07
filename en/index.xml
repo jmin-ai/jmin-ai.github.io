@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>J.Min&#39;Log</title>
+    <link>https://jmin-ai.github.io/en/</link>
+    <description>Recent content on J.Min&#39;Log</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 06 Sep 2025 10:18:34 +0800</lastBuildDate>
+    <atom:link href="https://jmin-ai.github.io/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Welcome to My Blog</title>
+      <link>https://jmin-ai.github.io/en/posts/first-post/</link>
+      <pubDate>Sat, 06 Sep 2025 10:18:34 +0800</pubDate>
+      <guid>https://jmin-ai.github.io/en/posts/first-post/</guid>
+      <description>&lt;p&gt;Hello, I&amp;rsquo;m XXX, currently researching large language models and AI applications. This blog is where I record my work, learning, and thoughts. The content will cover:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Large language model research and applications&lt;/li&gt;
+&lt;li&gt;AI model training and fine-tuning&lt;/li&gt;
+&lt;li&gt;Computer science and algorithms&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This blog is built with &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; and uses the &lt;a href=&#34;https://github.com/adityatelange/hugo-PaperMod&#34;&gt;PaperMod&lt;/a&gt; theme. I&amp;rsquo;ll update the content regularly, welcome to subscribe!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
